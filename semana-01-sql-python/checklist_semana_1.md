@@ -2,9 +2,9 @@
 
 - [x] Instalar Python 3.12 y crear entorno virtual `.venv`
 - [x] Instalar extensiones **Python** y **Jupyter** en VS Code
-- [ ] Instalar **Git** y configurar `user.name` y `user.email`
-- [ ] Crear repositorio `ds-ia-ruta-2027` en GitHub y hacer primer `git push`
-- [ ] Ejecutar `01_practica_inicial.ipynb` y verificar Python + Pandas + DuckDB
+- [x] Instalar **Git** y configurar `user.name` y `user.email`
+- [x] Crear repositorio `ds-ia-ruta-2027` en GitHub y hacer primer `git push`
+- [x] Ejecutar `01_practica_inicial.ipynb` y verificar Python + Pandas + DuckDB
 - [ ] Completar **SQLBolt** (Lecciones 1–18)
 - [ ] Completar **Mode SQL Intermediate**
 - [ ] Completar **Kaggle Learn: Intro to SQL** (Certificado gratis #1)
