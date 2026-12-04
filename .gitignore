@@ -1,0 +1,29 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Datos crudos pesados (evita subir archivos >50 MB a GitHub)
+data/raw/
+*.parquet
+*.db
+
+# Sistema operativo y editor
+.DS_Store
+Thumbs.db
+.vscode/
+!.vscode/extensions.json
